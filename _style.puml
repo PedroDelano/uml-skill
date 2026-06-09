@@ -1,0 +1,41 @@
+' Shared theme for all generated UML diagrams.
+' Included by every .puml file:  !include ../_style.puml
+' Edit here once to restyle every diagram.
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName "Helvetica"
+skinparam defaultFontSize 12
+skinparam roundCorner 6
+skinparam ArrowColor #5B6B7A
+skinparam linetype polyline
+
+skinparam class {
+  BackgroundColor #FBFCFE
+  BorderColor #4C7CB0
+  ArrowColor #5B6B7A
+  FontColor #1F2933
+  AttributeFontColor #52606D
+  StereotypeFontColor #7B8794
+}
+
+skinparam entity {
+  BackgroundColor #FBFCFE
+  BorderColor #3F8F6E
+}
+
+skinparam sequence {
+  ArrowColor #5B6B7A
+  LifeLineBorderColor #9AA5B1
+  LifeLineBackgroundColor #EEF2F6
+  ParticipantBorderColor #4C7CB0
+  ParticipantBackgroundColor #FBFCFE
+  ActorBorderColor #4C7CB0
+  DatabaseBackgroundColor #F3EEF8
+  DatabaseBorderColor #8257A8
+}
+
+skinparam note {
+  BackgroundColor #FFF8E1
+  BorderColor #D6A419
+}
